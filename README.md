@@ -343,3 +343,8 @@ IT Altitudes Inc. prepares structured, documented reference datasets for researc
 **Support:** support@italtitudesdataset.zohodesk.in
 
 *© 2026 IT Altitudes Inc. Original documentation and value-added materials subject to applicable rights.*
+
+
+## Jupyter Notebook Preview Walkthrough
+
+Explore the dataset with a reproducible Python notebook: [BIS_Entity_List_Preview_Exploration.ipynb](BIS_Entity_List_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
