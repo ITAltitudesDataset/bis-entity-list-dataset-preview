@@ -3,13 +3,24 @@
 </p>
 
 
-# BIS Entity List Dataset — Free 50-Row Buyer Preview
+# BIS Entity List Reference Dataset
+### Structured U.S. Export-Control & Regulatory Reference Data
 
-### U.S. Export Control & Trade Compliance Reference Data | IT Altitudes Inc.
+**Prepared by IT Altitudes Inc. | Free 50-Record Buyer Preview**
 
-**Free Preview Available in Excel, CSV & JSON**
+Explore structured BIS Entity List reference records with entity names, associated countries, Federal Register citations, and source-reported license requirement information.
 
-🛒 **[Purchase the Complete BIS Entity List Dataset on Gumroad](https://italtitudes.gumroad.com/l/cuwozq)**
+The preview lets you inspect the dataset structure before choosing the complete buyer package.
+
+**START HERE — EVALUATE BEFORE YOU BUY**
+
+1. Download the sample in Excel, CSV, or JSON.
+2. Review the four available fields and example records.
+3. Explore the complete dataset and buyer package on Gumroad.
+
+**[Download Excel Preview](https://raw.githubusercontent.com/ITAltitudesDataset/bis-entity-list-dataset-preview/main/BIS_GitHub_Release_50_Row_Preview.xlsx)** · **[Download CSV Preview](https://raw.githubusercontent.com/ITAltitudesDataset/bis-entity-list-dataset-preview/main/BIS_Entity_List_50_Row_Preview.csv)** · **[Download JSON Preview](https://raw.githubusercontent.com/ITAltitudesDataset/bis-entity-list-dataset-preview/main/BIS_Entity_List_50_Row_Preview.json)**
+
+**[GET THE COMPLETE BIS DATASET — GUMROAD](https://italtitudes.gumroad.com/l/cuwozq)**
 
 ---
 
@@ -82,6 +93,22 @@ The value of the IT Altitudes buyer kit comes from its structured preparation, o
 - **Improve analytical workflows:** Use reference records for research, comparison, and data modeling.
 - **Enable software testing:** Evaluate data schemas and prototype non-production analytical systems.
 - **Understand the data:** Use accompanying documentation to interpret fields, sources, and limitations.
+
+## Buyer Package & Evaluation Path
+
+The free sample helps buyers assess the available record structure and field suitability before purchase.
+
+The complete buyer package is intended for users who need broader structured reference coverage beyond the 50-record sample. Visit the Gumroad product page for current package contents, delivery formats, and commercial terms.
+
+**Recommended evaluation path:**
+- **Inspect:** Download the 50-record preview in your preferred format.
+- **Assess:** Review entity names, country labels, Federal Register citations, and license requirement text.
+- **Apply:** Consider the dataset for research, analytics, ETL development, dashboard prototyping, and educational workflows.
+- **Purchase:** Visit the product page for the complete buyer package.
+
+**[View the Complete BIS Dataset on Gumroad](https://italtitudes.gumroad.com/l/cuwozq)**
+
+---
 
 ## 🎯 Who Can Benefit?
 
