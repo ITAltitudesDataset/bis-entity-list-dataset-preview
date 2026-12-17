@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/bis-entity-list-banner.svg" alt="BIS Entity List Reference Dataset — IT Altitudes Inc." width="100%" />
+  <img src="assets/bis-entity-list-banner.webp" alt="BIS Entity List Dataset — IT Altitudes Inc." width="100%" />
 </p>
 
 
@@ -302,7 +302,9 @@ These are provider preparation activities and do not constitute independent gove
 Official reference resources:
 
 - [Bureau of Industry and Security](https://www.bis.gov/)
-- [BIS — Entity List](https://www.bis.gov/entity-list)\n- [BIS — Export Administration Regulations, Part 744](https://www.bis.gov/regulations/ear/744)\n- [eCFR — Supplement No. 4 to Part 744, Entity List](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-744/appendix-Supplement%20No.%204%20to%20Part%20744)
+- [BIS — Entity List](https://www.bis.gov/entity-list)
+- [BIS — Export Administration Regulations, Part 744](https://www.bis.gov/regulations/ear/744)
+- [eCFR — Supplement No. 4 to Part 744, Entity List](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-744/appendix-Supplement%20No.%204%20to%20Part%20744)
 
 IT Altitudes Inc. is an independent dataset provider and is not affiliated with, sponsored by, or endorsed by BIS or the U.S. Department of Commerce.
 
