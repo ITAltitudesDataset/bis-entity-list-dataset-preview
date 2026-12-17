@@ -5,16 +5,25 @@
 <path d="M0 465 Q360 420 690 465 T1600 445 V600 H0Z" fill="#03152d" opacity=".85"/>
 <g fill="none" stroke="#65cfff" stroke-width="3" opacity=".5"><path d="M1120 70 Q1320 10 1510 115"/><path d="M1170 180 Q1350 80 1540 205"/><path d="M1200 260 Q1390 170 1580 280"/></g>
 <g transform="translate(1180 300)" fill="#d7e9f5" opacity=".95"><path d="M0 105h340l-45 55H65z"/><rect x="70" y="30" width="50" height="75" fill="#ffad31"/><rect x="126" y="12" width="58" height="93" fill="#e6f2fa"/><rect x="190" y="42" width="62" height="63" fill="#ffad31"/><path d="M10 105V0h8v105M18 8h170M18 8l70 40" stroke="#d7e9f5" stroke-width="6" fill="none"/></g>
+<!-- IT Altitudes logo treatment based on the supplied brand artwork -->
+<g transform="translate(70 28)">
+<rect width="540" height="132" rx="5" fill="#fff"/>
+<rect x="0" y="0" width="120" height="132" fill="#08b8ed"/>
+<path d="M18 112 L60 15 L102 112 L60 88 Z" fill="#fff"/>
+<path d="M31 91 L60 31 L89 91 L60 76 Z" fill="#00e51b"/>
+<rect x="120" y="0" width="420" height="88" fill="#08b8ed"/>
+<text x="138" y="78" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="bold" fill="#fff" letter-spacing="-2">IT Altitudes</text>
+<text x="142" y="119" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="bold" fill="#08b8ed">Right Solutions @ Any Time</text>
+</g>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="70" y="75" fill="#7dd3fc" font-size="25" font-weight="bold" letter-spacing="3">IT ALTITUDES INC.</text>
-<text x="70" y="175" fill="#fff" font-size="76" font-weight="bold">BIS ENTITY LIST</text>
-<text x="70" y="242" fill="url(#gold)" font-size="52" font-weight="bold">REFERENCE DATASET</text>
-<text x="72" y="294" fill="#dbeafe" font-size="28">Structured U.S. Export-Control &amp; Regulatory Reference Data</text>
-<text x="72" y="350" fill="#c7e6fb" font-size="22">Organized entity names • Countries • Federal Register citations • License requirements</text>
-<g transform="translate(70 400)"><rect width="280" height="92" rx="14" fill="#0b3e68" stroke="#5cc8ff"/><text x="22" y="38" fill="#fff" font-size="23" font-weight="bold">TRADE RESEARCH</text><text x="22" y="68" fill="#bfe9ff" font-size="18">Structured reference fields</text></g>
-<g transform="translate(370 400)"><rect width="280" height="92" rx="14" fill="#0b3e68" stroke="#5cc8ff"/><text x="22" y="38" fill="#fff" font-size="23" font-weight="bold">RISK ANALYTICS</text><text x="22" y="68" fill="#bfe9ff" font-size="18">Research &amp; assessment</text></g>
-<g transform="translate(670 400)"><rect width="280" height="92" rx="14" fill="#0b3e68" stroke="#5cc8ff"/><text x="22" y="38" fill="#fff" font-size="23" font-weight="bold">DATA INTEGRATION</text><text x="22" y="68" fill="#bfe9ff" font-size="18">ETL • BI • Prototyping</text></g>
-<g transform="translate(1030 400)"><rect width="500" height="92" rx="14" fill="url(#gold)"/><text x="28" y="38" fill="#062344" font-size="25" font-weight="bold">FREE 50-RECORD PREVIEW</text><text x="28" y="68" fill="#062344" font-size="19">Excel  |  CSV  |  JSON</text></g>
+<text x="70" y="220" fill="#fff" font-size="76" font-weight="bold">BIS ENTITY LIST</text>
+<text x="70" y="287" fill="url(#gold)" font-size="52" font-weight="bold">REFERENCE DATASET</text>
+<text x="72" y="339" fill="#dbeafe" font-size="28">Structured U.S. Export-Control &amp; Regulatory Reference Data</text>
+<text x="72" y="385" fill="#c7e6fb" font-size="22">Organized entity names • Countries • Federal Register citations • License requirements</text>
+<g transform="translate(70 415)"><rect width="280" height="78" rx="14" fill="#0b3e68" stroke="#5cc8ff"/><text x="22" y="34" fill="#fff" font-size="23" font-weight="bold">TRADE RESEARCH</text><text x="22" y="61" fill="#bfe9ff" font-size="18">Structured reference fields</text></g>
+<g transform="translate(370 415)"><rect width="280" height="78" rx="14" fill="#0b3e68" stroke="#5cc8ff"/><text x="22" y="34" fill="#fff" font-size="23" font-weight="bold">RISK ANALYTICS</text><text x="22" y="61" fill="#bfe9ff" font-size="18">Research &amp; assessment</text></g>
+<g transform="translate(670 415)"><rect width="280" height="78" rx="14" fill="#0b3e68" stroke="#5cc8ff"/><text x="22" y="34" fill="#fff" font-size="23" font-weight="bold">DATA INTEGRATION</text><text x="22" y="61" fill="#bfe9ff" font-size="18">ETL • BI • Prototyping</text></g>
+<g transform="translate(1030 415)"><rect width="500" height="78" rx="14" fill="url(#gold)"/><text x="28" y="34" fill="#062344" font-size="25" font-weight="bold">FREE 50-RECORD PREVIEW</text><text x="28" y="61" fill="#062344" font-size="19">Excel  |  CSV  |  JSON</text></g>
 <text x="72" y="555" fill="#fff" font-size="20">Source: U.S. Department of Commerce — Bureau of Industry and Security (BIS)</text>
 <text x="1525" y="555" fill="#ffd43b" font-size="20" text-anchor="end">Explore the complete dataset on Gumroad</text>
 </g></svg>
