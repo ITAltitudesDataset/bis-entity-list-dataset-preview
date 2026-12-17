@@ -41,9 +41,9 @@ Explore the dataset in your preferred format.
 
 | Format | Recommended For | Download |
 |---|---|---|
-| Excel (.xlsx) | Spreadsheet review and analysis | [View Excel Preview](https://github.com/ITAltitudesDataset/bis-entity-list-dataset-preview) |
-| CSV (.csv) | Python, R, SQL, and data analytics | [Download CSV Preview](BIS_Entity_List_50_Row_Preview.csv) |
-| JSON (.json) | Developers, application testing, and data integration | [Download JSON Preview](BIS_Entity_List_50_Row_Preview.json) |
+| Excel (.xlsx) | Spreadsheet review and analysis | [Download Excel Preview](https://raw.githubusercontent.com/ITAltitudesDataset/bis-entity-list-dataset-preview/main/BIS_GitHub_Release_50_Row_Preview.xlsx) |
+| CSV (.csv) | Python, R, SQL, and data analytics | [Download CSV Preview](https://raw.githubusercontent.com/ITAltitudesDataset/bis-entity-list-dataset-preview/main/BIS_Entity_List_50_Row_Preview.csv) |
+| JSON (.json) | Developers, application testing, and data integration | [Download JSON Preview](https://raw.githubusercontent.com/ITAltitudesDataset/bis-entity-list-dataset-preview/main/BIS_Entity_List_50_Row_Preview.json) |
 
 The Excel preview is available in the repository alongside the CSV and JSON files.
 
@@ -275,7 +275,7 @@ These are provider preparation activities and do not constitute independent gove
 Official reference resources:
 
 - [Bureau of Industry and Security](https://www.bis.gov/)
-- [Electronic Code of Federal Regulations — Part 744, Supplement No. 4](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-744/appendix-Supplement%20No.%204%20to%20Part%20744)
+- [BIS — Entity List](https://www.bis.gov/entity-list)\n- [BIS — Export Administration Regulations, Part 744](https://www.bis.gov/regulations/ear/744)\n- [eCFR — Supplement No. 4 to Part 744, Entity List](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-744/appendix-Supplement%20No.%204%20to%20Part%20744)
 
 IT Altitudes Inc. is an independent dataset provider and is not affiliated with, sponsored by, or endorsed by BIS or the U.S. Department of Commerce.
 
