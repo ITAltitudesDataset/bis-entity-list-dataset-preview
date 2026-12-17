@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/it-altitudes-portfolio-banner.svg" alt="IT Altitudes Inc. — Research-ready reference datasets" width="100%" />
+  <img src="assets/bis-entity-list-banner.svg" alt="BIS Entity List Reference Dataset — IT Altitudes Inc." width="100%" />
 </p>
 
 
